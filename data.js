@@ -612,7 +612,7 @@ const COURSE = {
     {d:62, iso:"2026-12-01", flag:"pquiz", covers:"Current Topics + Exact Trig Values + Other Old Topic",
       topic:"Exploring Transformations", num:"6.4",
       note:D("12BLJg_twdcynJa3b9xpwdl3FrkwfKYHz"),
-      ans:"", /* key: D("1bsIGdWRx54oJf4lNkBjqp9eHaJmS7tgH") */ extras:[
+      ans:D("1bsIGdWRx54oJf4lNkBjqp9eHaJmS7tgH"), /* key: D("1bsIGdWRx54oJf4lNkBjqp9eHaJmS7tgH") */ extras:[
       ["Ms Havrot 6.4: Transformations of Sinusoidal Functions","https://www.youtube.com/watch?v=bRPBImnpr1Y","vid"],
       ["Transformation Investigation",D("1_HHLDNsm1ZMnPgSspkeB6qa8wPcVhCYS"),"doc"],
       ["Answers",D("1_o0AhFRC_BxzmKyPv9hKThQSRQCE8Zxy"),"ans"],

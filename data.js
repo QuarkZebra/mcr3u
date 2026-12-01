@@ -688,6 +688,7 @@ const COURSE = {
       note:D("1YRvgX_8miXnuAUNfoMJ2QvBDmi3hKfj1"),
       ans:"", /* key: D("1Np4YU7KA5zRcmqI3R_HvN2smgjdrRvfA") */ extras:[
       ["Unit 7 Prerequisite Skills (answers included)",D("1yWx_m8uvFlSvPdh32lRa_AOOhTRqXXxk"),"skills"],
+      ["Core Concepts: Arithmetic Sequences (answers included)",D("190lhUQrsPzpt-GKX3ZqHR5e5DHbnteAh"),"skills"],
       ["JensenMath: Arithmetic & Geometric Sequences (full lesson, 18 min)","https://www.youtube.com/watch?v=-_myO_Lmdbw","vid"],
       ["Ms Havrot 7.1: Arithmetic Sequences","https://www.youtube.com/watch?v=Kywsd6LKXKg","vid"],
       ["JensenMath: Sequences Worksheet",D("1wLUlIfZJCEIHCRd4TFASrN9_Q71W8TJb"),"doc"],
@@ -696,6 +697,7 @@ const COURSE = {
     {d:71, iso:"2026-12-14", topic:"Arithmetic Series", num:"7.2",
       note:D("1_2G8AIGTT4SdKJhUgTWOA9XgmQyc7TKj"),
       ans:"", /* key: D("14_2JMCadpwKliGWLL_-oANh-xZbFHS3a") */ extras:[
+      ["Core Concepts: Arithmetic Series (answers included)",D("1Ul-UcJ_tg-R2q3P6ocEttZ41mALcLU7d"),"skills"],
       ["Sum of an Arithmetic Series, Intro (4 min)","https://www.youtube.com/watch?v=coLNGmu624s","vid"],
       ["JensenMath: Arithmetic & Geometric Series (full lesson, 16 min)","https://www.youtube.com/watch?v=JtnMrqsA9Io","vid"],
       ["Ms Havrot: Arithmetic Series (Part 1)","https://www.youtube.com/watch?v=1TfHHTSS1jk","vid"],
@@ -707,6 +709,7 @@ const COURSE = {
       topic:"Geometric Sequences", num:"7.3",
       note:D("1Oj210nWTLwvlxo0PkwJpD2aeIRfxqiLo"),
       ans:"", /* key: D("1ewN626og8EpmQRHj-9CDJFsYdpwDDCkO") */ extras:[
+      ["Core Concepts: Geometric Sequences (answers included)",D("1JS1WETrdTGbSIXHQN21qBHZNTAW2wGxz"),"skills"],
       ["JensenMath: More Arithmetic & Geometric Sequences (full lesson, 19 min)","https://www.youtube.com/watch?v=5W_kr8KsffA","vid"],
       ["Ms Havrot 7.2: Geometric Sequences","https://www.youtube.com/watch?v=jtVesKxLyIA","vid"],
       ["JensenMath: Arithmetic & Geometric Sequences Worksheet",D("1NtPO_KIAtVkTmMjmeyU3uwXUAvH4Zv1_"),"doc"],
@@ -715,6 +718,7 @@ const COURSE = {
     {d:73, iso:"2026-12-16", topic:"Geometric Series", num:"7.4",
       note:D("1qIvJJqWc53MxMLaqaIDmPXDEXsE-8N0o"),
       ans:"", /* key: D("1SPxT23KAvfoMKNwMSXkVvAyM4NxpZ3Iz") */ extras:[
+      ["Core Concepts: Geometric Series (answers included)",D("1bXDEQYLH-Tg9BJMqyyMkDn43XmFwQEMo"),"skills"],
       ["Sum of a Geometric Series (4 min)","https://www.youtube.com/watch?v=mcnblnEsf98","vid"],
       ["Ms Havrot: Sum of a Geometric Series","https://www.youtube.com/watch?v=4iHjc5vi3rQ","vid"],
       ["JensenMath: More Series Problems Worksheet",D("1fS3v_LVXp_DZe0k_FZlxt1ux2pzKJ9fN"),"doc"],
@@ -725,6 +729,7 @@ const COURSE = {
       noteLabel:"Blank Note & Practice Problems",
       note:D("1bG1c7fbVWSXhw7akwLuPzughdj3hlFxD"),
       ans:"", /* key: D("10czApFa2sNWXpWtSGaIqludtvrXbH_V0") */ extras:[
+      ["Core Concepts: Recursive Sequences (answers included)",D("1M4w_CqGPBIZGWvxvb-fjdEDsV195joFd"),"skills"],
       ["Khan: Evaluating Sequences in Recursive Form","https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:sequences/x2f8bb11595b61c86:general-sequences/v/recursive-formulas-for-sequences","vid"],
       ["JensenMath: Recursive Functions (full lesson, 17 min)","https://www.youtube.com/watch?v=dLPs0-G_Hkg","vid"],
       ["Khan: Converting Recursive & Explicit Forms","https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:sequences/x2f8bb11595b61c86:constructing-arithmetic-sequences/e/explicit-and-recursive-formulas-of-arithmetic-sequences","doc"],
@@ -738,6 +743,7 @@ const COURSE = {
       noteLabel:"Blank Note & Practice Problems",
       note:D("1DrXK8dmMwVsw-0NfTsiA9S1kw6IGo2ws"),
       ans:"", /* key: D("1OI_Zacdg3hA_9cE5fOR-eCPNqAQRQLx3") */ extras:[
+      ["Core Concepts: Pascal's Triangle and Binomial Expansions (answers included)",D("1vG-lJBaN_i9aXAmO2apP9w2j7aizMiJc"),"skills"],
       ["Expanding Binomials with Pascal's Triangle (8 min)","https://www.youtube.com/watch?v=cBK4imK7wKM","vid"],
       ["JensenMath: Top 10 Patterns in Pascal's Triangle (19 min)","https://www.youtube.com/watch?v=MwFxofHwr2g","vid"],
       ["Ms Havrot: Pascal's Triangle & Binomial Expansion","https://www.youtube.com/watch?v=_alTrrhD4v8","vid"],
@@ -749,6 +755,7 @@ const COURSE = {
     {d:77, iso:"2027-01-05", topic:"Simple Interest", num:"7.5",
       note:D("1ZZvOMYCneIXDd-70z4eEvYSk80ziA5EE"),
       ans:"", /* key: D("1ceeIg2FrFOTymgKit4uBDzm49kima0Oz") */ extras:[
+      ["Core Concepts: Simple and Compound Interest (answers included)",D("1CuLi20A5fsyCejSwsdZTkg_7xiOMhBSm"),"skills"],
       ["Simple Interest in 3 Minutes (3 min)","https://www.youtube.com/watch?v=jtFE94lf7Vw","vid"],
       ["Ms Havrot: Simple Interest","https://www.youtube.com/watch?v=FDcpl3Zd4oo","vid"],
     ]},
@@ -769,6 +776,7 @@ const COURSE = {
       topic:"Annuities: Future Value", num:"7.8",
       note:D("1CFMqYpLy6iYnb0F8CkB1OmtSs5Iuyr2b"),
       ans:"", /* key: D("1_uhOql_Xs1QiJ57CKCYxdRDasxTineeD") */ extras:[
+      ["Core Concepts: Annuities (answers included)",D("1aWoXD17VDUNovt971kXJJ9qgEefCM_No"),"skills"],
       ["Andrighetti: Annuities, Future & Present Value (21 min)","https://www.youtube.com/watch?v=4uEOwzDvYlQ","vid"],
       ["Ms Havrot: Future Value of an Annuity","https://www.youtube.com/watch?v=nbTQ-wEHt3g","vid"],
     ]},

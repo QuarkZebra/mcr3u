@@ -155,6 +155,7 @@ const COURSE = {
     ]},
     {d:12, iso:"2026-09-17", topic:"Review", 
       noteLabel:"Practice Test", ansLabel:"Answers", note:D("1I_8eD2RqIKQxYa5IiBFse8QcwZU_glzy"), ans:D("1q86jo86PfKqo4g-iuqSss1qB9bbSEWYQ"), extras:[
+      ["Core Concepts Review",D("1RGNYSMqNk6FG4rOuE1uf_gxF678OV_39"),"skills"], ["Solutions",D("1TwNEk4Z07Z6dmAWIZzg2_ITsCf55DL9t"),"ans"],
       ["Ms Havrot: Chapter 1 Practice Test","https://www.youtube.com/watch?v=pJPaVZTtiGE","vid"],
       ["Transforming Domain & Range Practice",D("1Ke1I4WAOhmPcGB51oyfMLzMELB-BwZg9"),"doc"],
       ["Answers",D("1KeNWvjLYCUn0dkP7uMbBigagw8xYzFn-"),"ans"],
@@ -266,6 +267,7 @@ const COURSE = {
       noteLabel:"Unit 2 Review Package", ansLabel:"Answers",
       note:D("1v6eRnFTu7NBisPQbwTL7YXMF6waETfHQ"),
       ans:D("1b-RrPEKibWzg6PZCzFUefARgD2GXH0vX"), /* key: D("1b-RrPEKibWzg6PZCzFUefARgD2GXH0vX") */ extras:[
+      ["Core Concepts Review",D("1zbdVorUSfgWgwQ30R6ctEsJqVbf18CSX"),"skills"], ["Solutions",D("1VStp_-ldGMgHQ9ooMUgCNmnoINYsCctw"),"ans"],
       ["Ms Havrot: Chapter 2 Practice Test","https://www.youtube.com/watch?v=xz-uUAnH8Wk","vid"],
       ["Review Questions",D("1CwCDD87KecF4N4PrKHVar_y8MyAMqTEk"),"doc"],
       ["Answers",D("1DID_X4PiHBjTXL7MmK7vzCWc0sdG5YZT"),"ans"],
@@ -354,6 +356,7 @@ const COURSE = {
     ]},
     {d:33, iso:"2026-10-20", topic:"Review",
       noteLabel:"Practice Test", ansLabel:"Answers", note:D("1vJKXlLkFEhADUpaadr_1DPjDeODkT8yM"), ans:D("1LTuQgIFojaJk802fuNQTtCgXKPNsGlxX"), /* key: D("1LTuQgIFojaJk802fuNQTtCgXKPNsGlxX") */ extras:[
+      ["Core Concepts Review",D("1tGumGJ2H0sVVaHbtP3yhiFTqOCY2EwZa"),"skills"], ["Solutions",D("1pSiEfAiR-M6qb7QfK8gNmTxcomSxstjB"),"ans"],
       ["Ms Havrot: Chapter 3 Practice Test (Part 1)","https://www.youtube.com/watch?v=Php2E7O9tAQ","vid"],
       ["Ms Havrot: Chapter 3 Practice Test (Part 2)","https://www.youtube.com/watch?v=XHgoHFdrp2k","vid"],
       ["JensenMath: Quadratics Unit Review",D("1y0dTdbIT-EJoYSFguwLSZEruKOOQj2ax"),"doc"],
@@ -442,6 +445,7 @@ const COURSE = {
       ans:D("1XRAbGoiXEUgghABdDVzgQd5x8ywdwMcC"), /* key: D("1XRAbGoiXEUgghABdDVzgQd5x8ywdwMcC") */ extras:[]},
     {d:44, iso:"2026-11-04", topic:"Review",
       noteLabel:"Practice Test", ansLabel:"Answers", note:D("1szeU8lZZNA6vErQ59f0zuupeLfIhfSFH"), ans:D("1LlGbt85NeAnPE7d_ek-xsxpvtRJHArJB"), /* key: D("1LlGbt85NeAnPE7d_ek-xsxpvtRJHArJB") */ extras:[
+      ["Core Concepts Review",D("1-k9paQRFF3uAyZIBe2K9B-uOEQUOwR2i"),"skills"], ["Solutions",D("12Qr3orf7ByLbVu_L89ONIHj2WPOXFa7F"),"ans"],
       ["Ms Havrot: Chapter 4 Practice Test (Part B)","https://www.youtube.com/watch?v=hNfJdisuCaQ","vid"],
       ["Review Questions",D("1iHVFMs2eDE0w-e4U_vxM1yoODDl7wuMx"),"doc"],
       ["Answers",D("1i7mrSmWO20Ers4DjTypBjGM9Iszyr6-s"),"ans"],

@@ -603,7 +603,7 @@ const COURSE = {
     ]},
     {d:61, iso:"2026-11-30", topic:"Interpreting Sinusoidal Functions", num:"6.3",
       note:D("1NBHij19eME0Wajs60bfg43PiEt0eF-ZV"),
-      ans:"", /* key: D("16wPzQ09Iw1yKDypip29zc0TlgoShvEyJ") */ extras:[
+      ans:D("16wPzQ09Iw1yKDypip29zc0TlgoShvEyJ"), /* key: D("16wPzQ09Iw1yKDypip29zc0TlgoShvEyJ") */ extras:[
       ["Khan: Midline, Amplitude and Period (5 min)","https://www.youtube.com/watch?v=s4cLM0l1gd4","vid"],
       ["Ms Havrot 6.3: Interpreting Sinusoidal Functions","https://www.youtube.com/watch?v=-LGqUsObWrw","vid"],
       ["Analysing Graphs Worksheet",D("1a9Gpby6yNzrEUGZKUvFp2Wwsc_H7sKaJ"),"doc"],

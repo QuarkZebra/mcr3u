@@ -589,6 +589,7 @@ const COURSE = {
       note:D("1hhz84UQgPyBifCy6oGUGOrPbrCsRlsHo"),
       ans:D("1Wkixpm1SsP6160sgRJvKm9OKsLQpqoMY"), /* key: D("1Wkixpm1SsP6160sgRJvKm9OKsLQpqoMY") */ extras:[
       ["Unit 6 Prerequisite Skills (answers included)",D("1KQb59eHXBgw3rdH-Aveqs-eMiB80SLve"),"skills"],
+      ["Core Concepts: Reading a Periodic Graph (answers included)",D("1YnB4zbiJD3ZTHIu0rvrNuLY_lPvCd07w"),"skills"],
       ["JensenMath: Periodic Functions (full lesson, 16 min)","https://www.youtube.com/watch?v=oWuEVzdAF3k","vid"],
       ["Ms Havrot 6.1: Periodic Functions","https://www.youtube.com/watch?v=xDSoGT-PESk","vid"],
       ["JensenMath: Periodic Behaviour Worksheet",D("1FGd-zFEkhf1Hi1AUOi8PXPeTMV2xprwc"),"doc"],
@@ -597,6 +598,7 @@ const COURSE = {
     {d:60, iso:"2026-11-27", topic:"Properties of Sinusoidal Functions", num:"6.2",
       note:D("1v2gLoEu8tPO0Mz9aZRzzVnAO0cD6Q0ud"),
       ans:D("1s4dxDOnl7H_pqvDgVUJfq0FEnRtWijLw"), /* key: D("1s4dxDOnl7H_pqvDgVUJfq0FEnRtWijLw") */ extras:[
+      ["Core Concepts: The Graphs of sin x and cos x (answers included)",D("1JsWxjcMMq4WBRJUiXFf9nrRc8dgOj_zy"),"skills"],
       ["Watch a Circle Draw the Sine Graph (30 sec)","https://www.youtube.com/watch?v=Q55T6LeTvsA","vid"],
       ["JensenMath: From the Unit Circle to the Sine & Cosine Graphs (9 min)","https://www.youtube.com/watch?v=nzGnlvWZ2Rg","vid"],
       ["Ms Havrot 6.2: y = sin x and y = cos x","https://www.youtube.com/watch?v=ki4wmo_j8ls","vid"],
@@ -617,6 +619,7 @@ const COURSE = {
       topic:"Exploring Transformations", num:"6.4",
       note:D("12BLJg_twdcynJa3b9xpwdl3FrkwfKYHz"),
       ans:D("1bsIGdWRx54oJf4lNkBjqp9eHaJmS7tgH"), /* key: D("1bsIGdWRx54oJf4lNkBjqp9eHaJmS7tgH") */ extras:[
+      ["Core Concepts: What a, k, d and c Do (answers included)",D("1pKQu-sZ2gKCa3fuOwa4hVqrPHV1Xz4q8"),"skills"],
       ["Ms Havrot 6.4: Transformations of Sinusoidal Functions","https://www.youtube.com/watch?v=bRPBImnpr1Y","vid"],
       ["Transformation Investigation",D("1_HHLDNsm1ZMnPgSspkeB6qa8wPcVhCYS"),"doc"],
       ["Answers",D("1_o0AhFRC_BxzmKyPv9hKThQSRQCE8Zxy"),"ans"],
@@ -624,6 +627,7 @@ const COURSE = {
     {d:63, iso:"2026-12-02", topic:"Graphing Sinusoidal Functions", num:"6.5",
       note:D("1lnWLQtPaDderivvW9rFTvCKbKS2coIbB"),
       ans:"", /* key: D("1VNLqhVyKFOHONKmKvDoUWuHw9Q1avCpD") */ extras:[
+      ["Core Concepts: Graphing from the Equation (answers included)",D("1oydRMkw3VfqNatPZzbMCmyhg7RTssjqp"),"skills"],
       ["JensenMath: Graphing Transformed Sine & Cosine (full lesson, 22 min)","https://www.youtube.com/watch?v=dPNcPTnmuZw","vid"],
       ["Ms Havrot 6.5: Sketching with Transformations","https://www.youtube.com/watch?v=emoBZSxrphw","vid"],
       ["Trig Function Practice",D("1ZcaRWQE6K9NHLvckYBoodakrbqTIZrBO"),"doc"],
@@ -635,6 +639,7 @@ const COURSE = {
       noteLabel:"Equations from Graphs Blank Note & Practice Problems",
       note:D("17NMuA6ynW8ZVMwWXfOrRN0J4Xgf7sCy8"),
       ans:"", /* key: D("1fwPkd9l9Pk23WXmN4PHbfLS3zSrR6Atp") */ extras:[
+      ["Core Concepts: Equation from a Graph (answers included)",D("19zypVfObNQr5hwUxmy56_RvOvMs_XNxn"),"skills"],
       ["JensenMath: Finding the Equation from a Graph (full lesson, 23 min)","https://www.youtube.com/watch?v=_ZcxZozR31M","vid"],
       ["Ms Havrot 6.6: Equations from Graphs","https://www.youtube.com/watch?v=cpHiZ-8mxmc","vid"],
       ["Ms Havrot 6.6: Equations from Graphs (homework)","https://www.youtube.com/watch?v=VNjUNCUoxxo","vid"],
@@ -651,6 +656,7 @@ const COURSE = {
     {d:66, iso:"2026-12-07", topic:"Solving Problems with Sinusoidal Models", num:"6.7",
       note:D("164tuZ7p9urzrLM2oGZO-CVZbBGZDzwt5"),
       ans:"", /* key: D("1xrFjPCTYSPJ857ViHSrHaJw5XfmQYlqH") */ extras:[
+      ["Core Concepts: Sinusoidal Models (answers included)",D("1_Z7sZLhmaQr2-QMJnMV6y5HUviXcaZLk"),"skills"],
       ["Ferris Wheel & Temperature Word Problems (17 min)","https://www.youtube.com/watch?v=KOOORDz_AYw","vid"],
       ["JensenMath: Trig Applications (full lesson, 22 min)","https://www.youtube.com/watch?v=vA9cXLhgRz8","vid"],
       ["Ms Havrot 6.7: Trigonometric Models","https://www.youtube.com/watch?v=E_f1OhciJ3M","vid"],

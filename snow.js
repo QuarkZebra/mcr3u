@@ -142,7 +142,10 @@
       const ang=Math.atan2(-H*.15*Math.PI*Math.cos(Math.PI*p),span);
       team.style.width=w+"px";team.style.display="block";
       team.style.transform=`translate(${x}px,${y}px) rotate(${ang}rad)`;
-      for(let n=0;n<2;n++)sparks.push({x:x+8*s,y:y+(128+Math.random()*26)*s,vx:-30-Math.random()*50,vy:-10+Math.random()*50,l:1,r:.8+Math.random()*1.6});
+      /* gold trail off the back of the runner: the div turns about its centre, so turn the anchor with it */
+      const ox=6*s-w/2,oy=(150-82)*s,ca=Math.cos(ang),sa=Math.sin(ang);
+      const tx=x+w/2+ox*ca-oy*sa,ty=y+82*s+ox*sa+oy*ca;
+      for(let n=0;n<3;n++)sparks.push({x:tx+(Math.random()-.5)*6*s,y:ty+(Math.random()-.5)*7*s,vx:-20-Math.random()*40,vy:-12+Math.random()*24,l:1,r:.8+Math.random()*1.6});
     }else team.style.display="none";
     cx.fillStyle="#ffe08a";
     for(let i=sparks.length-1;i>=0;i--){

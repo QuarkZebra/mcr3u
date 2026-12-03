@@ -626,7 +626,7 @@ const COURSE = {
     ]},
     {d:63, iso:"2026-12-02", topic:"Graphing Sinusoidal Functions", num:"6.5",
       note:D("1lnWLQtPaDderivvW9rFTvCKbKS2coIbB"),
-      ans:"", /* key: D("1VNLqhVyKFOHONKmKvDoUWuHw9Q1avCpD") */ extras:[
+      ans:D("1VNLqhVyKFOHONKmKvDoUWuHw9Q1avCpD"), /* key: D("1VNLqhVyKFOHONKmKvDoUWuHw9Q1avCpD") */ extras:[
       ["Core Concepts: Graphing from the Equation (answers included)",D("1oydRMkw3VfqNatPZzbMCmyhg7RTssjqp"),"skills"],
       ["JensenMath: Graphing Transformed Sine & Cosine (full lesson, 22 min)","https://www.youtube.com/watch?v=dPNcPTnmuZw","vid"],
       ["Ms Havrot 6.5: Sketching with Transformations","https://www.youtube.com/watch?v=emoBZSxrphw","vid"],

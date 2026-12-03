@@ -638,7 +638,7 @@ const COURSE = {
     {d:64, iso:"2026-12-03", topic:"Equations from Graphs", num:"6.6",
       noteLabel:"Equations from Graphs Blank Note & Practice Problems",
       note:D("17NMuA6ynW8ZVMwWXfOrRN0J4Xgf7sCy8"),
-      ans:"", /* key: D("1fwPkd9l9Pk23WXmN4PHbfLS3zSrR6Atp") */ extras:[
+      ans:D("1fwPkd9l9Pk23WXmN4PHbfLS3zSrR6Atp"), /* key: D("1fwPkd9l9Pk23WXmN4PHbfLS3zSrR6Atp") */ extras:[
       ["Core Concepts: Equation from a Graph (answers included)",D("19zypVfObNQr5hwUxmy56_RvOvMs_XNxn"),"skills"],
       ["JensenMath: Finding the Equation from a Graph (full lesson, 23 min)","https://www.youtube.com/watch?v=_ZcxZozR31M","vid"],
       ["Ms Havrot 6.6: Equations from Graphs","https://www.youtube.com/watch?v=cpHiZ-8mxmc","vid"],

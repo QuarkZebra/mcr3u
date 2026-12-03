@@ -68,6 +68,7 @@ body.vc #vcur{display:block}
 #vcur .ghosts,#vcur .theme,#vcur .hud{opacity:0;transition:opacity .2s}
 #vcur.on .ghosts,#vcur.on .theme,#vcur.on .hud{opacity:1}
 #vcur.hid .ghosts,#vcur.hid .theme,#vcur.hid .hud{opacity:0}
+#vcur.on:not(.lk) .theme{opacity:0}   /* 3 Dec 2026: off a link the normal pointer shows */
 #vcur .lbl{font-family:var(--mono);font-size:10px;font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round;transition:opacity .15s}
 #vcur .skull,#vcur .haz{opacity:0;transition:opacity .12s;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
 #vcur .parh{fill:none;stroke:var(--bg);stroke-width:5.5;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
@@ -75,7 +76,7 @@ body.vc #vcur{display:block}
 #vcur .vtx{transition:transform .12s;transform-origin:center;transform-box:fill-box}
 #vcur.dn .vtx{transform:scale(2)}
 
-@media(hover:hover) and (pointer:fine){body.vc,body.vc *{cursor:none!important}body.vc input,body.vc textarea{cursor:auto!important}}
+@media(hover:hover) and (pointer:fine){body.vc.vlk,body.vc.vlk *{cursor:none!important}body.vc input,body.vc textarea{cursor:auto!important}}
 .page{max-width:1080px;margin:0 auto;padding:2.5rem 1.5rem 4rem;position:relative;z-index:1}
 
 /* Today hero — click it to jump to that day in the table */
@@ -1334,29 +1335,26 @@ function drawStatic(){
 if(reduce)drawStatic();else bgRaf=requestAnimationFrame(loop);
 
 /* ══════════ MCR3U cursor: the parabola ══════════
-   The pointer is a parabola whose vertex is the hotspot, its arms swept
-   back against the direction of travel; move fast and the arms stretch like
-   a comet, with the stretch factor a read out. It drops samples along its
-   path; stop hard after a fast run and a burst of points grows outward.
-   Over a link nothing is drawn; a short readout for the unit's function
+   Shown only over a link (3 Dec 2026): a parabola whose vertex is the
+   hotspot, arms swept back against the direction of travel, and a short
+   readout for the unit's function
    (parabola, exponential, sinusoid in degrees, a sequence of terms, a
    reciprocal) follows the pointer's position across the link. */
 const THEME={
-  samples:true,
+  samples:false,
   subject(name){return /quadratic/i.test(name)?"quad":/exponential/i.test(name)?"exp":/trig|sinusoid/i.test(name)?"trig":/discrete/i.test(name)?"seq":/rational|radical/i.test(name)?"rat":/function/i.test(name)?"fn":""},
   init(S){
     S.e={parh:S.el("path","parh"),par:S.el("path","par"),vtx:S.el("circle","vtx",{r:2.4})};
   },
   burst(S){for(let i=0;i<12;i++){const a=i/12*6.283+Math.random()*.4,v=2.5+Math.random()*2;S.drop(S.mx,S.my,S.c,800,{vx:Math.cos(a)*v,vy:Math.sin(a)*v,burst:true,w:3,grow:2.2})}},
   frame(S){
-    const e=S.e,{mx,my,c,boost,sp}=S;
+    const e=S.e,{mx,my,c,boost}=S;
     const dx=-Math.cos(S.ang),dy=-Math.sin(S.ang),nx=-dy,ny=dx;
-    const w=9+4*boost+Math.min(sp,40)*.5,L=12+6*boost+Math.min(sp,40)*1.6,a=L/(w*w);
+    const w=9+4*boost,L=12+6*boost,a=L/(w*w);
     let d="";
     for(let i=0;i<=16;i++){const s=-w+2*w*i/16,q=a*s*s;d+=(i?"L":"M")+(mx+nx*s+dx*q).toFixed(1)+" "+(my+ny*s+dy*q).toFixed(1)}
     e.par.setAttribute("d",d);e.par.setAttribute("stroke",c);e.par.setAttribute("stroke-width",2.2+boost);e.parh.setAttribute("d",d);
     e.vtx.setAttribute("cx",mx);e.vtx.setAttribute("cy",my);e.vtx.setAttribute("fill",c);
-    if(S.fast>0){S.label="a = "+a.toFixed(2);S.labelOp=S.fast}
     const warn=S.onAns||S.onHaz;[e.par,e.parh,e.vtx].forEach(el=>el.style.opacity=warn?0:1);
     if(S.on&&S.kind&&S.rect&&!warn&&boost>.5){
       const r=S.rect,u=Math.max(-1,Math.min(1,(mx-(r.left+r.right)/2)/Math.max(20,r.width/2))),m=s=>s.replace("-","−");
@@ -1440,7 +1438,6 @@ const THEME={
       S.kind=t?subject(t):"";S.entered=performance.now();
       S.mx=e.clientX;S.my=e.clientY;S.now=performance.now();   // the pointer may have jumped here before its move event
       S.tgt=t;if(t&&THEME.enter)THEME.enter(S);
-      if(t&&t.closest("header")){S.now=performance.now();S.mx=e.clientX;S.my=e.clientY;(THEME.hello||THEME.burst)(S)}   // a top-of-page control: the site's hello (or its burst) greets the pointer
     }
   });
   document.addEventListener("mouseout",e=>{if(!e.relatedTarget){tgt=null;hide=false}});
@@ -1465,12 +1462,9 @@ const THEME={
       else{S.on=true;S.rect=r}
     }
     S.boost+=((S.on?1:0)-S.boost)*.2;
+    const lk=S.on&&!hide;if(lk!==S.lk){S.lk=lk;svg.classList.toggle("lk",lk);document.body.classList.toggle("vlk",lk)}   /* 3 Dec 2026 (Matt): the site's glyph only over a link; no trail, no speed effects */
     S.c=S.on&&tcol?tcol:accent();
     S.fast=Math.max(0,Math.min(1,(S.sp-FAST)/12));
-    if(THEME.samples&&S.sp>.8&&!hide&&Math.hypot(S.mx-ldx,S.my-ldy)>=10){S.drop(S.mx,S.my,THEME.sampleColor?THEME.sampleColor(S):S.c,1400,THEME.sample?THEME.sample(S):null);ldx=S.mx;ldy=S.my}
-    pk=Math.max(S.sp,pk*.94);
-    if(pk>26&&S.sp<5&&!burst){burst=true;THEME.burst(S)}
-    if(pk<10)burst=false;
     S.samples.length=0;
     for(let i=live.length-1;i>=0;i--){
       const g=live[i],age=now-g.born;

@@ -651,7 +651,7 @@ const COURSE = {
     {d:65, iso:"2026-12-04", flag:"quiz", covers:"Current Topics + Exponential Growth/Decay",
       topic:"Modelling Investigation",
       noteLabel:"Investigation Handout", note:D("1gAcM-4uXSfwy9uV6-xqDikadWhXjXKD1"),
-      ans:"", /* key: D("17IzKFCGRFXBLAr4tKS2ygQMNZRC4Un39") */ extras:[
+      ans:D("17IzKFCGRFXBLAr4tKS2ygQMNZRC4Un39"), /* key: D("17IzKFCGRFXBLAr4tKS2ygQMNZRC4Un39") */ extras:[
       ["Ms Havrot: Trig Function Practice Quiz","https://www.youtube.com/watch?v=DGqkffa6RCM","vid"],
     ]},
     {d:66, iso:"2026-12-07", topic:"Solving Problems with Sinusoidal Models", num:"6.7",

@@ -646,11 +646,12 @@ const COURSE = {
       ["JensenMath: Equation from Graph Worksheet",D("1L5_Cz5vFBBT_mAa-zbr3Z7U7JhWSBLJ1"),"doc"],
       ["Answers",D("1uh6FFljvAUX30YPq5eLtsV9Ka7roVs08"),"ans"],
     ]},
-    /* d8 handout deliberately NOT posted — group investigation, no reading ahead.
-       Handout: D("16qpkhwJzZM2KG0rRbg-ArrKlwQwkysm_") */
+    /* d8 handout: 4 Dec 2026 the no-measuring investigation (08 Modelling Periodic Data) replaced
+       the measuring one, posted on the day. Old measuring handout: D("16qpkhwJzZM2KG0rRbg-ArrKlwQwkysm_") */
     {d:65, iso:"2026-12-04", flag:"quiz", covers:"Current Topics + Exponential Growth/Decay",
       topic:"Modelling Investigation",
-      noteLabel:"Investigation Handout", note:"", ans:"", extras:[
+      noteLabel:"Investigation Handout", note:D("1gAcM-4uXSfwy9uV6-xqDikadWhXjXKD1"),
+      ans:"", /* key: D("17IzKFCGRFXBLAr4tKS2ygQMNZRC4Un39") */ extras:[
       ["Ms Havrot: Trig Function Practice Quiz","https://www.youtube.com/watch?v=DGqkffa6RCM","vid"],
     ]},
     {d:66, iso:"2026-12-07", topic:"Solving Problems with Sinusoidal Models", num:"6.7",

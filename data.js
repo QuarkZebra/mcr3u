@@ -656,7 +656,7 @@ const COURSE = {
     ]},
     {d:66, iso:"2026-12-07", topic:"Solving Problems with Sinusoidal Models", num:"6.7",
       note:D("164tuZ7p9urzrLM2oGZO-CVZbBGZDzwt5"),
-      ans:"", /* key: D("1xrFjPCTYSPJ857ViHSrHaJw5XfmQYlqH") */ extras:[
+      ans:D("1xrFjPCTYSPJ857ViHSrHaJw5XfmQYlqH"), /* key: D("1xrFjPCTYSPJ857ViHSrHaJw5XfmQYlqH") */ extras:[
       ["Core Concepts: Sinusoidal Models (answers included)",D("1_Z7sZLhmaQr2-QMJnMV6y5HUviXcaZLk"),"skills"],
       ["Ferris Wheel & Temperature Word Problems (17 min)","https://www.youtube.com/watch?v=KOOORDz_AYw","vid"],
       ["JensenMath: Trig Applications (full lesson, 22 min)","https://www.youtube.com/watch?v=vA9cXLhgRz8","vid"],

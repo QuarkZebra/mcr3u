@@ -70,12 +70,14 @@ const COURSE = {
     {d:2, iso:"2026-09-02", topic:"Relations & Functions", num:"1.1",
       note:D("1cm7gMlmC3AAc08ZOjtO0N6gf2xYkh40J"),
       ans:D("1veD3azsZ6Td-OuGXUx-3cC45RZ-zpOPS"), /* key: D("1veD3azsZ6Td-OuGXUx-3cC45RZ-zpOPS") */ extras:[
+      ["Core Concepts: Relations and Functions (answers included)",D("1B18VtZBg7lAlwl4nCaqr1A6tF2AgsUn7"),"skills"],
       ["Ms Havrot 1.1: Relations & Functions","https://www.youtube.com/watch?v=8ndTq9VM6KM","vid"],
       ["Khan: What is a function?","https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-linear-equations-functions/8th-functions-and-function-notation/v/what-is-a-function","vid"],
     ]},
     {d:3, iso:"2026-09-03", topic:"Function Notation", num:"1.2",
       note:D("1QCVnUcj1qgG5yQglLbfxrMw3Y12nyQU6"),
       ans:D("1gRDwyoVyPltoFprg9FLEn07IVOo0YTPY"), /* key: D("1gRDwyoVyPltoFprg9FLEn07IVOo0YTPY") */ extras:[
+      ["Core Concepts: Function Notation (answers included)",D("1adlhwloiMiOwwvfqUxWB0Whm2wmDGSjl"),"skills"],
       ["Ms Havrot 1.2: Function Notation","https://www.youtube.com/watch?v=3_WTOAB4n-s","vid"],
       ["Khan: Function Notation Example","https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-linear-equations-functions/8th-functions-and-function-notation/v/understanding-function-notation-example-3","vid"],
       ["Function Notation Worksheet",D("1DeWzXMrOjoYrm9eEE3GwuGi3x_E6lqyx"),"doc"],
@@ -86,12 +88,14 @@ const COURSE = {
     {d:4, iso:"2026-09-04", topic:"Parent Functions", num:"1.3",
       note:D("1prh3eBXvZvt4QO2iygWBxcufkqQSWqRb"),
       ans:D("1OhwWe7hZC7jNiv0PMsm2jwel_mRaa1qB"), /* key: D("1OhwWe7hZC7jNiv0PMsm2jwel_mRaa1qB") */ extras:[
+      ["Core Concepts: Parent Functions (answers included)",D("1AK3b4SKont-w3MtmKq8yO-tc3kJOwpO0"),"skills"],
       ["Ms Havrot 1.3: Parent Functions","https://www.youtube.com/watch?v=A2Xp6aaFYnw","vid"],
       ["Ms Havrot 1.3: Finite Differences, Increasing & Decreasing","https://www.youtube.com/watch?v=ov9jc09ynuA","vid"],
     ]},
     {d:5, iso:"2026-09-08", topic:"Domain & Range", num:"1.4",
       note:D("1gB6iFHYbFXsEPxCj2aaQSFVRfAvjGYNe"),
       ans:D("1cO1C4TuJxH7vyddn1Y3UvWX0C7v4tr8r"), /* key: D("1cO1C4TuJxH7vyddn1Y3UvWX0C7v4tr8r") */ extras:[
+      ["Core Concepts: Domain and Range (answers included)",D("1qbg4xO-nMv0b3xtxkvMP5CurR2P-Omjt"),"skills"],
       ["Ms Havrot 1.4: Domain and Range","https://www.youtube.com/watch?v=FLGpA8QFYBw","vid"],
       ["Domain & Range in Set Notation","https://www.youtube.com/watch?v=vNqhnWrkPyY","vid"],
       ["Domain & Range from Graphs","https://www.youtube.com/watch?v=YjVc9ookvRs","vid"],
@@ -112,6 +116,7 @@ const COURSE = {
     {d:7, iso:"2026-09-10", topic:"Inverse Functions", num:"1.5",
       note:D("1VEfMQq_T1WsP_zZKvdzcvUjWatQCR4W4"),
       ans:D("1m1HwDyosbMYSc-9X7vfgx4ZzcypiGYMd"), /* key: D("1m1HwDyosbMYSc-9X7vfgx4ZzcypiGYMd") */ extras:[
+      ["Core Concepts: Inverse Functions (answers included)",D("1k5Bwy8_9-KVdHOUBo1Od5RCWmUm9Lhmc"),"skills"],
       ["Ms Havrot 1.5: Inverse Functions","https://www.youtube.com/watch?v=vfxoaiCaqk8","vid"],
       ["Inverse Functions Worksheet",D("1MIxluvaZYlVKiLwB7e7pTI-dZvCUj-SA"),"doc"],
       ["Answers",D("1MIvL0ozQ1bDWve90b7VXskJS9qKIB-HT"),"ans"],
@@ -121,6 +126,7 @@ const COURSE = {
     {d:8, iso:"2026-09-11", topic:"Exploring Transformations", num:"1.6",
       note:"https://drive.google.com/file/d/1WrbAp_2-EcZA4UPD-gqcsbvzGO1Es6yX/view",
       ans:D("1gG_lg0EmqX-gTrDrghi_E07SFYbZ0su_"), /* key: D("1gG_lg0EmqX-gTrDrghi_E07SFYbZ0su_") */ extras:[
+      ["Core Concepts: Exploring Transformations (answers included)",D("11xzfaHgZZv0bVsYfXqhIZ-QAUD11acnk"),"skills"],
       ["Ms Havrot 1.6: Vertical & Horizontal Translations","https://www.youtube.com/watch?v=dRIwgEtUYA0","vid"],
       ["Ms Havrot 1.6: Reflections in the x- and y-axis","https://www.youtube.com/watch?v=j4N18JHLHoo","vid"],
       ["Ms Havrot 1.7: Stretches & Compressions","https://www.youtube.com/watch?v=tF4P2Y47Odk","vid"],
@@ -133,6 +139,7 @@ const COURSE = {
     {d:9, iso:"2026-09-14", topic:"Combining Transformations", num:"1.7",
       note:D("1akxaxRixo1Xi_iayhrdsI0b5RN1PU472"),
       ans:D("1DlXJ1psygp4pWBPQ0ybJPA4gdIczVuEY"), /* key: D("1DlXJ1psygp4pWBPQ0ybJPA4gdIczVuEY") */ extras:[
+      ["Core Concepts: Combining Transformations (answers included)",D("1Zcz-A6yFhgtLNYOXGqnz5zkt0VpEqqns"),"skills"],
       ["Ms Havrot 1.7: Why the x-changes Feel Backwards","https://www.youtube.com/watch?v=H-IdTIi7Xr8","vid"],
       ["Ms Havrot 1.8: Mapping Rules","https://www.youtube.com/watch?v=Wkf24MjBC-U","vid"],
       ["All Types of Horizontal Transformations",D("1IRSqmlv38BnELA7tpwDTrk7rl6acdEwi"),"doc"],

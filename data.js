@@ -723,7 +723,7 @@ const COURSE = {
       ["JensenMath: Trig Functions Unit Review",D("1-_j8rmJXIIjAsNDAqK_5A_xed03M_no_"),"doc"],
       ["Answers",D("1FkyAkDFksxttmyI3zPEk-6sb_NJ9_ZEr"),"ans"],
     ]},
-    {d:69, iso:"2026-12-10", flag:"test", covers:"Unit 6 + Exponential Functions",
+    {d:69, iso:"2026-12-10", flag:"test", covers:"Unit 6",
       topic:"", extras:[]},
   ]},
 

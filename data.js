@@ -152,7 +152,9 @@ const COURSE = {
       ["Answers",D("1-wvF71NaXvYAV4XO6LLuh8-o5XzlNVV7"),"ans"],
     ]},
     {d:10, iso:"2026-09-15", topic:"Transformations Practice", 
-      noteLabel:"Practice Quiz", ansLabel:"Answers", note: D("1YRDqxsp5zRaZA4K7lXXvSU2Yed7SDgw6"), ans:D("1hXatDA233-TTd2pBXtfm5nnI_I0ExfxW"), extras:[]},
+      noteLabel:"Practice Quiz", ansLabel:"Answers", note: D("1YRDqxsp5zRaZA4K7lXXvSU2Yed7SDgw6"), ans:D("1hXatDA233-TTd2pBXtfm5nnI_I0ExfxW"), extras:[
+      ["Core Concepts: Sketching Transformed Functions (answers included)",D("1xi3SM701b2pwhxaHHFExAVansweQpdKj"),"skills"],
+    ]},
     {d:11, iso:"2026-09-16", flag:"quiz", covers:"Current Topics + Factoring",
       topic:"",
       note:"", ans:"", extras:[
@@ -252,6 +254,7 @@ const COURSE = {
       noteLabel:"Sheet 2.6 · Notes & Practice",
       note:D("1Fd-xq2miRxvQDU_jmtk2WmjHpA-mcM2O"),
       ans:D("1if-Bd6yVnT4Anvt9wmqGB5XwiH22cu82"), /* key: D("1if-Bd6yVnT4Anvt9wmqGB5XwiH22cu82") */ extras:[
+      ["Core Concepts: Factored Denominators and BEDMAS (answers included)",D("1CBqRRiLrOm6TXn3YtqDmuz3pFPv_fauQ"),"skills"],
       ["Ms Havrot: Adding & Subtracting Rational Expressions","https://www.youtube.com/watch?v=TGdEY0DPmnI","vid"],
       ["Adding Rational Expressions","https://www.youtube.com/watch?v=Wk8ZZhE9ZjI","vid"],
       ["Subtracting Rational Expressions","https://www.youtube.com/watch?v=c-8xQyU0ch0","vid"],
@@ -264,6 +267,7 @@ const COURSE = {
       noteLabel:"Sheet 2.7 · Notes & Practice",
       note:D("1l36tcwlK6Cb37Yt3MAKWMRUM3tNkr_Gh"),
       ans:D("1TfpLtTBB30SfynBg_8gvEw417acoi9xt"), /* key: D("1TfpLtTBB30SfynBg_8gvEw417acoi9xt") */ extras:[
+      ["Core Concepts: Factored Denominators and BEDMAS (answers included)",D("1CBqRRiLrOm6TXn3YtqDmuz3pFPv_fauQ"),"skills"],
       ["Order of Operations with Rational Expressions",D("1AzD-0XfsUG8NloThMnDJrNIOD-QIBNmG"),"doc"],
       ["Answers",D("1WwmFDonBoze4TegiPoUW9kUVSMV6hANV"),"ans"],
       ["Extra Practice (step-by-step solutions)",D("1g67FUfGN0QAP9BmSoCAVEROtFD7nUlZ7"),"doc"],
@@ -338,7 +342,8 @@ const COURSE = {
       topic:"Solving Quadratics & the Discriminant", num:"3.5",
       note:D("1mZonA8_Qjh2etiS0DxprxcPa6NDQGohf"),
       ans:D("1Fc98G0ZRBU2WBVVHSN5YPmobF7LAjOw8"), /* key: D("1Fc98G0ZRBU2WBVVHSN5YPmobF7LAjOw8") */ extras:[
-      ["Core Concepts: Solving Quadratics and the Discriminant (answers included)",D("1ZC1vOGvlL2COQJ4J_IMdPFfbnYVhHyeW"),"skills"],
+      ["Core Concepts: Solving by Factoring (answers included)",D("1ZC1vOGvlL2COQJ4J_IMdPFfbnYVhHyeW"),"skills"],
+      ["Core Concepts: The Quadratic Formula and the Discriminant (answers included)",D("1B7DBsUBCsAWdPQycowm_JMu7rJCKQ-GX"),"skills"],
       ["Ms Havrot 3.5: Solving Quadratic Equations","https://www.youtube.com/watch?v=gFnXJaS93mY","vid"],
       ["Where the Quadratic Formula Comes From","https://www.mathsisfun.com/algebra/quadratic-equation-derivation.html","doc"],
       ["JensenMath: Solving by Factoring Worksheet",D("1ikeR9ZuwzySkvSPdcYo90nJCt5NzzW0S"),"doc"],
@@ -537,7 +542,8 @@ const COURSE = {
       topic:"Trig Ratios for Any Angle", num:"5.4",
       note:D("1-luPpRhDQNfP91DofFLVBB5YVCSSMe-S"),
       ans:D("15ICBZzKaFyF035RTsFO44EQ9u-vX4EKv"), /* key: D("15ICBZzKaFyF035RTsFO44EQ9u-vX4EKv") */ extras:[
-      ["Core Concepts: Ratios for Any Angle (answers included)",D("1p4lV7qVxYRll54t9idNrO4pDAq4twWBD"),"skills"],
+      ["Core Concepts: Two Angles with One Ratio (answers included)",D("1p4lV7qVxYRll54t9idNrO4pDAq4twWBD"),"skills"],
+      ["Core Concepts: Solving for an Angle (answers included)",D("1N9e519Ve9QDeJMe58y6EG_XIoOpT9RBA"),"skills"],
       ["JensenMath: Finding Angles from 0° to 360° (full lesson, 21 min)","https://www.youtube.com/watch?v=PHs_7MSGssI","vid"],
       ["Ms Havrot 5.4: Trig Ratios Between 0 and 360 degrees","https://www.youtube.com/watch?v=KCu9zQ36kEk","vid"],
       ["Unit Circle Practice",D("1W9_vIVdn6b28G0y2V3f0Gon4wPrV4Ac_"),"doc"],

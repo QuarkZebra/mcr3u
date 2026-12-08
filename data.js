@@ -375,6 +375,7 @@ const COURSE = {
       note:D("1debMv_rGlsySZMCJq2F5L-AGdEw2vgJo"),
       ans:D("1kVQlVBiVZ5Qf9awFBhM15hWiUsBYqYhT"), /* key: D("1kVQlVBiVZ5Qf9awFBhM15hWiUsBYqYhT") */ extras:[
       ["Unit 4 Prerequisite Skills (answers included)",D("1Xtx248GDqRVTtbMYa0Q3qy-fTfwactUm"),"skills"],
+      ["Core Concepts: Integer Exponents (answers included)",D("1yg-uudF2kxLtGMj2IH4-lR8j9fluN0sV"),"skills"],
       ["Ms Havrot 4.2: Integer Exponents","https://www.youtube.com/watch?v=FDjUeC3WJWU","vid"],
       ["Zero, Negative & Fractional Exponents","https://www.youtube.com/watch?v=tOuCdKqO6-s","vid"],
       ["Exponent Law Practice",D("1hsNHVnExBiUJ5tECuL25-6n2BRxNUTVm"),"doc"],
@@ -385,6 +386,7 @@ const COURSE = {
     {d:36, iso:"2026-10-23", topic:"Rational Exponents", num:"4.2",
       note:D("1mSVRt7DOKDPQqwATdmwwATKiD9sZ1-lO"),
       ans:D("1zr4WHpM8IIkfgJalxWHb9HLzPEsnI2rd"), /* key: D("1zr4WHpM8IIkfgJalxWHb9HLzPEsnI2rd") */ extras:[
+      ["Core Concepts: Rational Exponents (answers included)",D("1tTFnvRrvmkGTZaViKj_PxMCXUU4wO0hR"),"skills"],
       ["Ms Havrot 4.3: Rational Exponents","https://www.youtube.com/watch?v=R0lhsIEBC6k","vid"],
       ["Simplifying Rational Exponents","https://www.youtube.com/watch?v=S34NM0Po0eA","vid"],
       ["Rational Exponents Practice",D("182zS4hOiXNe8B6RxQf09IoOOmXEmqjiG"),"doc"],
@@ -396,6 +398,7 @@ const COURSE = {
     {d:37, iso:"2026-10-26", topic:"Simplifying Expressions with Exponents", num:"4.3",
       note:D("1lUxGr_jL-u8A1GgyktCtzrZnXClH7FCk"),
       ans:D("1H0P03PwhteSGjCq5IKqxdGY_vVbcb1zp"), /* key: D("1H0P03PwhteSGjCq5IKqxdGY_vVbcb1zp") */ extras:[
+      ["Core Concepts: Simplifying with Exponent Laws (answers included)",D("17d2PV37bo5ZZVP3Ddur7T-EvM0AW0jJn"),"skills"],
       ["Ms Havrot 4.4: Simplifying Expressions with Exponents","https://www.youtube.com/watch?v=5xA4yb9HuvU","vid"],
       ["Exponent Worksheet",D("18OkSTlX0wHwBtbrPsPz8bW6ABk8ZgI-q"),"doc"],
       ["Challenging Exponent Law Practice",D("1i5T_lW37ljSpdkk88FAGv-Vw4QLGCreM"),"doc"],
@@ -405,6 +408,7 @@ const COURSE = {
       topic:"Properties of Exponential Functions", num:"4.4",
       note:D("1jwNg2L39_9B8Q-dvTpMIt-VsOCz19iVq"),
       ans:D("1iRLeHh85YyGHQvbgSuItbhXbBZdt_nDN"), /* key: D("1iRLeHh85YyGHQvbgSuItbhXbBZdt_nDN") */ extras:[
+      ["Core Concepts: Properties of Exponential Functions (answers included)",D("1DSg2PQfBuOXFRHlb-MBYjcxYUuhGpSCL"),"skills"],
       ["Ms Havrot 4.5: Graphing Exponential Functions","https://www.youtube.com/watch?v=C0EsktjZIxE","vid"],
       ["Analysing Exponential Graphs","https://www.youtube.com/watch?v=fe1Hsqyetzk","vid"],
       ["Exponential Graph Analysis",D("1hN_LwGeCyfv3sA9Z4_8-PLEl63bIvZ_Q"),"doc"],
@@ -415,6 +419,7 @@ const COURSE = {
     {d:39, iso:"2026-10-28", topic:"Transformations of Exponential Functions", num:"4.5",
       note:D("1sISi9NWWo76FwiXG-aa5Fu4JWCZCIyes"),
       ans:D("1r1vTPJiULMHrXdctrm9yBDKNezT1rtYw"), /* key: D("1r1vTPJiULMHrXdctrm9yBDKNezT1rtYw") */ extras:[
+      ["Core Concepts: Transformations of Exponential Functions (answers included)",D("1YLSP5kWIzL8eDY9MBnsodOZ1I8DaSQ9k"),"skills"],
       ["Ms Havrot 4.6: Transformations of Exponential Functions","https://www.youtube.com/watch?v=3hafG0rPiYg","vid"],
       ["Graphing Using Transformations","https://www.youtube.com/watch?v=3sCF7c6G3Y8","vid"],
       ["JensenMath: Transformations Worksheet",D("1skYJ0XjVorYpTvrW_SncLN3Rx6tTXAFN"),"doc"],
@@ -428,6 +433,7 @@ const COURSE = {
     {d:41, iso:"2026-10-30", topic:"Applications: Growth & Decay", num:"4.6",
       note:D("1Bltk9GFdpJMoE68tflyyxm0AbkI-JLfQ"),
       ans:D("1Ag-CTCxd7JZhg_LMG0NsZAKsYcwfVrna"), /* key: D("1Ag-CTCxd7JZhg_LMG0NsZAKsYcwfVrna") */ extras:[
+      ["Core Concepts: Growth and Decay (answers included)",D("1WMBFEDbaD0yZdaW_d_7dVmlkzS_Zo5_V"),"skills"],
       ["Ms Havrot 4.7: Growth, Decay & Applications","https://www.youtube.com/watch?v=K4J1N1mx1ts","vid"],
       ["Exponential Models Practice",D("1iOUDIFhIdVBoeVBCh8W5WEjZZbsAzLEw"),"doc"],
       ["Equation from a Table of Values",D("1hcaeMgf-KO6BZk2HGCZ6OFfV6alVPG0a"),"doc"],
@@ -445,7 +451,9 @@ const COURSE = {
     ]},
     {d:43, iso:"2026-11-03", topic:"Solving Exponential Equations", num:"4.7",
       note:D("1cLyX8-LR5HL_EJzUjWTD-HgvFv41nRvj"),
-      ans:D("1XRAbGoiXEUgghABdDVzgQd5x8ywdwMcC"), /* key: D("1XRAbGoiXEUgghABdDVzgQd5x8ywdwMcC") */ extras:[]},
+      ans:D("1XRAbGoiXEUgghABdDVzgQd5x8ywdwMcC"), /* key: D("1XRAbGoiXEUgghABdDVzgQd5x8ywdwMcC") */ extras:[
+      ["Core Concepts: Solving Exponential Equations (answers included)",D("1EZsfvqM15jtZ-eUrchDt5DMK7j-IPHIN"),"skills"],
+    ]},
     {d:44, iso:"2026-11-04", topic:"Review",
       noteLabel:"Practice Test", ansLabel:"Answers", note:D("1szeU8lZZNA6vErQ59f0zuupeLfIhfSFH"), ans:D("1LlGbt85NeAnPE7d_ek-xsxpvtRJHArJB"), /* key: D("1LlGbt85NeAnPE7d_ek-xsxpvtRJHArJB") */ extras:[
       ["Unit 4 Summary",D("1oGdxl2L3fZeW6kHjBFhu8Zvd1hC7KDxe"),"summary"],

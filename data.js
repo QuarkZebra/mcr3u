@@ -497,6 +497,7 @@ const COURSE = {
       note:D("1_vWtR_Uz2jkG6hU4XVw7xPhdutM4tZhp"),
       ans:D("1tZVW8AoyRSDMEUeXbh8RQ3__Os77W6fj"), /* key: D("1tZVW8AoyRSDMEUeXbh8RQ3__Os77W6fj") */ extras:[
       ["Unit 5 Prerequisite Skills (answers included)",D("1Jy0yY2PcGE4QAfkfB6Z1Za7YYSe05EDK"),"skills"],
+      ["Core Concepts: Trig Ratios of Acute Angles (answers included)",D("1NfQAKHg3dYOJkwJUbUOqTP7U1z7ehbSN"),"skills"],
       ["Khan: Secant, Cosecant & Cotangent Example (5 min)","https://www.youtube.com/watch?v=Q7htxHDN8LE","vid"],
       ["Mr Cioffi: Reciprocal Trig Ratios (8 min)","https://www.youtube.com/watch?v=o2arWOQYDqg","vid"],
       ["Ms Havrot 5.1: Primary & Reciprocal Trig Ratios","https://www.youtube.com/watch?v=YM2TLmh4QAE","vid"],
@@ -509,6 +510,7 @@ const COURSE = {
     {d:47, iso:"2026-11-09", topic:"Special Angles", num:"5.2",
       note:D("1K_NRqUJimp-XPG0h_GGSkUG7jsx2-WSM"),
       ans:D("1QEmlHCmLItpgeO6YxjgNYpPJkA0VCxRX"), /* key: D("1QEmlHCmLItpgeO6YxjgNYpPJkA0VCxRX") */ extras:[
+      ["Core Concepts: Special Angles (answers included)",D("1lUgRRWCiWnlFg17VacYYtsa9yozlynVo"),"skills"],
       ["Mr Cioffi: Special Angles (6 min)","https://www.youtube.com/watch?v=5ukd8tAEEGY","vid"],
       ["Exact Values from the Special Triangles (7 min)","https://www.youtube.com/watch?v=6NOZtD2Q6Y0","vid"],
       ["Ms Havrot 5.2: Exact Values with Special Triangles","https://www.youtube.com/watch?v=oABJcKscW08","vid"],
@@ -521,6 +523,7 @@ const COURSE = {
     {d:48, iso:"2026-11-10", topic:"Angles Beyond 90°", num:"5.3",
       note:D("1c6ajJ0q2IAgaqUwK2QsVc4waz_B1hBzP"),
       ans:D("1RrQnEIFZabl9rck_nAmq_-eXbamHWleK"), /* key: D("1RrQnEIFZabl9rck_nAmq_-eXbamHWleK") */ extras:[
+      ["Core Concepts: Angles Beyond 90 Degrees (answers included)",D("1N0F7hMOuwisTNkgia3p_URyZxMBKUj-H"),"skills"],
       ["JensenMath: Finding Related Angles (8 min)","https://www.youtube.com/watch?v=vSpTzF63BfI","vid"],
       ["Mr Cioffi: Co-terminal and Related Angles (12 min)","https://www.youtube.com/watch?v=zSY9TDUD4Tk","vid"],
       ["Ms Havrot 5.3: Trig Ratios for Angles Greater than 90 degrees","https://www.youtube.com/watch?v=H9dSvqUkDnE","vid"],
@@ -534,6 +537,7 @@ const COURSE = {
       topic:"Trig Ratios for Any Angle", num:"5.4",
       note:D("1-luPpRhDQNfP91DofFLVBB5YVCSSMe-S"),
       ans:D("15ICBZzKaFyF035RTsFO44EQ9u-vX4EKv"), /* key: D("15ICBZzKaFyF035RTsFO44EQ9u-vX4EKv") */ extras:[
+      ["Core Concepts: Ratios for Any Angle (answers included)",D("1p4lV7qVxYRll54t9idNrO4pDAq4twWBD"),"skills"],
       ["JensenMath: Finding Angles from 0° to 360° (full lesson, 21 min)","https://www.youtube.com/watch?v=PHs_7MSGssI","vid"],
       ["Ms Havrot 5.4: Trig Ratios Between 0 and 360 degrees","https://www.youtube.com/watch?v=KCu9zQ36kEk","vid"],
       ["Unit Circle Practice",D("1W9_vIVdn6b28G0y2V3f0Gon4wPrV4Ac_"),"doc"],
@@ -543,6 +547,7 @@ const COURSE = {
     {d:50, iso:"2026-11-12", topic:"Trig Identities", num:"5.5",
       note:D("13o-EtHxGXVAhepHVOgr8F69W1cni52oL"),
       ans:D("1mpIndCEUYAk3MOn7nSwhxdXMfYQgMl7V"), /* key: D("1mpIndCEUYAk3MOn7nSwhxdXMfYQgMl7V") */ extras:[
+      ["Core Concepts: Trig Identities (answers included)",D("1Yj6fuONFVXqsDmVFumpzL0LbDG8h_HtW"),"skills"],
       ["Mr Cioffi: Trig Identities (14 min)","https://www.youtube.com/watch?v=JPeY1cfG64g","vid"],
       ["Ms Havrot 5.5: Trigonometric Identities Explained","https://www.youtube.com/watch?v=GCEBhegMMM0","vid"],
       ["Ms Havrot: Trig Identities Made Easy","https://www.youtube.com/watch?v=c0wsJWgACoI","vid"],
@@ -567,6 +572,7 @@ const COURSE = {
       noteLabel:"Sine Law Blank Note & Practice Problems",
       note:D("1kmcnSOOZE49F0Eh7vxxoH4IH4pqlpCh4"),
       ans:D("1kC4N34yMs0L_hS70D407E7MTUPODJWVb"), /* key: D("1kC4N34yMs0L_hS70D407E7MTUPODJWVb") */ extras:[
+      ["Core Concepts: The Sine Law (answers included)",D("1k6vAGrcByx2AM4sPiGxqdp8OluXc5aWD"),"skills"],
       ["Sine Law: Finding a Side (4 min)","https://www.youtube.com/watch?v=brP75Ea17uM","vid"],
       ["Ms Havrot: The Sine Law","https://www.youtube.com/watch?v=goHdnHnW0sk","vid"],
       ["Sine & Cosine Law Practice",D("1WJqAjD2TKD4-8wVt3T7t3-G5s1ZiNFMs"),"doc"],
@@ -576,6 +582,7 @@ const COURSE = {
       noteLabel:"Ambiguous Case Blank Note & Practice Problems",
       note:D("1Wl5M1cZZhd8iXy2aA0On6IaNcFqVGPuW"),
       ans:D("13chXM-KgNriX7tjDKpR1nI53OHckjT7D"), /* key: D("13chXM-KgNriX7tjDKpR1nI53OHckjT7D") */ extras:[
+      ["Core Concepts: The Ambiguous Case (answers included)",D("1VWOvLroFERBxZv640dP5l_7eymYShU1V"),"skills"],
       ["The Ambiguous Case: Why 0, 1 or 2 Triangles (5 min)","https://www.youtube.com/watch?v=S1oDtGHC2iA","vid"],
       ["The Ambiguous Case, Worked","https://www.youtube.com/watch?v=RCyjglaJo5w","vid"],
       ["Ambiguous Case Worksheet",D("1d1rFfGRTuhshg9Ez2ENU_KYoqNQOKKoL"),"doc"],
@@ -588,12 +595,14 @@ const COURSE = {
       topic:"Cosine Law", num:"5.8",
       note:D("1H7wBP1bgGdNlU0x27DbTH_CjpO_Z8rDB"),
       ans:D("1B4c57Ch6TdROzg1FAtuPg90vCwMScvBq"), /* key: D("1B4c57Ch6TdROzg1FAtuPg90vCwMScvBq") */ extras:[
+      ["Core Concepts: The Cosine Law (answers included)",D("1nH90APyJDCEmW2_-4dsLzX9AhFzvcbd8"),"skills"],
       ["Nerdstudy: The Cosine Law (6 min)","https://www.youtube.com/watch?v=9U07GLKicnM","vid"],
       ["Ms Havrot: The Cosine Law","https://www.youtube.com/watch?v=YR8xjSBBJaM","vid"],
     ]},
     {d:56, iso:"2026-11-20", topic:"Trig in Three Dimensions", num:"5.9",
       note:D("1Lm2q_8kSlzWmP4gLes0VGumfxYNj18FK"),
       ans:D("14w96g6jLAE1RVDo-CK4hKI0wkCi7-LZs"), /* key: D("14w96g6jLAE1RVDo-CK4hKI0wkCi7-LZs") */ extras:[
+      ["Core Concepts: Trig in Three Dimensions (answers included)",D("14svpd_DWpx13yod7g3s04bMQBuKpOQYi"),"skills"],
       ["JensenMath: Trig Problems in 2-D and 3-D (full lesson, 18 min)","https://www.youtube.com/watch?v=RoMMs_Zg3nM","vid"],
       ["Ms Havrot: 3-D Problems with Bearings","https://www.youtube.com/watch?v=V0kKrpqNBoE","vid"],
       ["JensenMath: Problems in 2-D and 3-D Worksheet",D("1rN-r8CkEAE7w8BCeih7BhJtY9AmcdHx_"),"doc"],

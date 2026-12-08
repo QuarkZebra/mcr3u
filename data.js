@@ -293,6 +293,7 @@ const COURSE = {
       note:D("1GcFhLF7mfzFutD3VevfFcFZPCDXfIjED"),
       ans:D("1NoyP-5JafrlV9q8LkWrYQcBtbjTd4PJl"), /* key: D("1NoyP-5JafrlV9q8LkWrYQcBtbjTd4PJl") */ extras:[
       ["Unit 3 Prerequisite Skills (answers included)",D("1ezirQeeryJlb3S5mLTcovi4Y2QpneOgw"),"skills"],
+      ["Core Concepts: Properties of Quadratic Functions (answers included)",D("1ftJl6LWiYi-xOxwurY1Zl3iu77i9If5r"),"skills"],
       ["Ms Havrot 3.1: Properties of Quadratic Functions","https://www.youtube.com/watch?v=MOT2XGonThs","vid"],
       ["Ms Havrot 3.1: Homework Examples","https://www.youtube.com/watch?v=pvAfEvuikTM","vid"],
       ["Properties Worksheet",D("1RepawH2pm059Xdi_AkO5_pThhxCON4ZO"),"doc"],
@@ -301,6 +302,7 @@ const COURSE = {
     {d:25, iso:"2026-10-07", topic:"Max/Min I: Completing the Square", num:"3.2",
       note:D("1HK-9OBuf6DsBtG5RX31HxsxlPEoHfzTH"),
       ans:D("1CTpoyug75BFjRGNpoiCaV6xdY02ACB_J"), /* key: D("1CTpoyug75BFjRGNpoiCaV6xdY02ACB_J") */ extras:[
+      ["Core Concepts: Completing the Square (answers included)",D("1sCuXsvltLf31VqROIdcTWRblbH36vn8N"),"skills"],
       ["Ms Havrot 3.2: Max & Min Values, the Easiest Way","https://www.youtube.com/watch?v=7m3J7vmmD3o","vid"],
       ["Standard to Vertex Form Practice",D("13EysFDIUFt251ktqcsLzGxCd8E4nB7nz"),"doc"],
       ["How to Solve Quadratics (reference note)",D("1370rile9QT6u63jms7Brm9L1Edhqu-JM"),"doc"],
@@ -310,6 +312,7 @@ const COURSE = {
     {d:26, iso:"2026-10-08", topic:"Max/Min II: Partial Factoring & Choosing a Method", num:"3.3",
       note:D("1-BD-OM_KRYaeDQaAWUN6KQjVIhTyY7zx"),
       ans:D("1vzodBY8YKrRzsgO86C934KEJN3p3dEQ3"), /* key: D("1vzodBY8YKrRzsgO86C934KEJN3p3dEQ3") */ extras:[
+      ["Core Concepts: Partial Factoring (answers included)",D("1kgM5wY-RpPZuLeOvYJ_djQX-o_Hh1LDH"),"skills"],
       ["Ms Havrot 3.2: Max & Min Values, the Easiest Way","https://www.youtube.com/watch?v=7m3J7vmmD3o","vid"],
       ["How to Solve Quadratics (reference note)",D("1370rile9QT6u63jms7Brm9L1Edhqu-JM"),"doc"],
     ]},
@@ -317,6 +320,7 @@ const COURSE = {
       topic:"Inverse of a Quadratic", num:"3.4",
       note:D("1WCtkSfdTdUAJ7ndtTTFe3oreiBkw9I_s"),
       ans:D("1kRk65_YpM98tuqaa0nAxevu4ETJnTWdA"), /* key: D("1kRk65_YpM98tuqaa0nAxevu4ETJnTWdA") */ extras:[
+      ["Core Concepts: The Inverse of a Quadratic (answers included)",D("1DcBObdgfcDabv08JuGmv9r5aDn-OoBUR"),"skills"],
       ["Ms Havrot 3.3: Inverse of a Quadratic Function","https://www.youtube.com/watch?v=9ras8m0rNmY","vid"],
       ["Khan: Flipping & Shifting Radical Functions","https://www.khanacademy.org/math/algebra-home/alg-radical-eq-func/alg-graphs-of-radical-functions/v/flipping-shifting-radical-functions","vid"],
       ["Square Root Function Practice",D("1MJEsyIZUyOq1L6Y6yOrwHPDn9qciOTJh"),"doc"],
@@ -328,6 +332,7 @@ const COURSE = {
       topic:"Solving Quadratics & the Discriminant", num:"3.5",
       note:D("1mZonA8_Qjh2etiS0DxprxcPa6NDQGohf"),
       ans:D("1Fc98G0ZRBU2WBVVHSN5YPmobF7LAjOw8"), /* key: D("1Fc98G0ZRBU2WBVVHSN5YPmobF7LAjOw8") */ extras:[
+      ["Core Concepts: Solving Quadratics and the Discriminant (answers included)",D("1ZC1vOGvlL2COQJ4J_IMdPFfbnYVhHyeW"),"skills"],
       ["Ms Havrot 3.5: Solving Quadratic Equations","https://www.youtube.com/watch?v=gFnXJaS93mY","vid"],
       ["Where the Quadratic Formula Comes From","https://www.mathsisfun.com/algebra/quadratic-equation-derivation.html","doc"],
       ["JensenMath: Solving by Factoring Worksheet",D("1ikeR9ZuwzySkvSPdcYo90nJCt5NzzW0S"),"doc"],
@@ -344,11 +349,13 @@ const COURSE = {
     {d:30, iso:"2026-10-15", topic:"Families of Quadratic Functions", num:"3.6",
       note:D("1BqFevvF_iH4EHJ74reSfkF-0SK81ZvEp"),
       ans:D("16X0Vu7M7k8IPuw98otp0mKdL0K3wIlok"), /* key: D("16X0Vu7M7k8IPuw98otp0mKdL0K3wIlok") */ extras:[
+      ["Core Concepts: Families of Quadratics (answers included)",D("1CKATHGrMLjNmc_x3tN7bwE35NONXpoTY"),"skills"],
       ["Ms Havrot 3.7: Families of Quadratic Functions","https://www.youtube.com/watch?v=L5vpJ3jcWYc","vid"],
     ]},
     {d:31, iso:"2026-10-16", topic:"Linear–Quadratic Systems", num:"3.7",
       note:D("1uP90ryBN8O1Ebpiwq_ZWRLMcXUL0Opsz"),
       ans:D("1QJlU5CfqAA9mff5l28IfxgFWFcDnrx8G"), /* key: D("1QJlU5CfqAA9mff5l28IfxgFWFcDnrx8G") */ extras:[
+      ["Core Concepts: Linear-Quadratic Systems (answers included)",D("1DLyZQeB64gjCE8A63DZBDexQgWBgqakm"),"skills"],
       ["Ms Havrot 3.8: Linear-Quadratic Systems","https://www.youtube.com/watch?v=1QuXn3hoRAU","vid"],
       ["Solving Linear Systems","https://www.youtube.com/watch?v=Ft2_QtXAnh8","vid"],
       ["JensenMath: Linear-Quadratic Systems Worksheet",D("1MkoIOvQqeNCJzT3JkCNBlesAKnvNJmA7"),"doc"],
@@ -358,6 +365,7 @@ const COURSE = {
       topic:"Quadratic Applications & Modelling", num:"3.8",
       note:D("1uvhBtUCe4Pty-sS0Z9KqwDJAFTmhMLcg"),
       ans:D("1jpQ4SAPsumwV7-mzfk19E3VY93A0c15Z"), /* key: D("1jpQ4SAPsumwV7-mzfk19E3VY93A0c15Z") */ extras:[
+      ["Core Concepts: Quadratic Applications (answers included)",D("1m9Uewwkct1ZjA0Xh6BuCoS2KjZ6u_FkM"),"skills"],
       ["Modelling Problems",D("15nQQbG7CiecLaTs7PfTcIXTQreCeHUxy"),"doc"],
       ["Answers",D("160Id0p6LbqrqAPsZIJlOdjrP-6AomcFn"),"ans"],
       ["Extra Modelling Question",D("18tgNL0nXk_qFXyeNyHq4yaDw4HibmHu5"),"doc"],

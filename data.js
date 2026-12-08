@@ -182,6 +182,7 @@ const COURSE = {
       note:D("1FhmUKKhbYLkpX1UpBbOI4oSXK2SSLeN7"),
       ans:D("1WfRDRcf8qTSD3WDLlBQjrspddgpIQ_Bc"), /* key: D("1WfRDRcf8qTSD3WDLlBQjrspddgpIQ_Bc") */ extras:[
       ["Unit 2 Prerequisite Skills (answers included)",D("1gemQgxRklB0fPrQ0kG2d_N8T-ZLRP-wW"),"skills"],
+      ["Core Concepts: Operations with Radicals (answers included)",D("1mayDHVtoGCjHZlcNw0AOTk7w7yQ6zhL6"),"skills"],
       ["Polynomial Review (optional)",D("1yp1psWtyLzOer2kV6zgv5N5dg-jpQgDo"),"doc"],
       ["Ms Havrot: Operations with Radicals","https://www.youtube.com/watch?v=bn0_s7Ug0UY","vid"],
       ["Simplifying Square Roots","https://www.youtube.com/watch?v=74iuGIaBgRc","vid"],
@@ -195,6 +196,7 @@ const COURSE = {
       noteLabel:"Sheet 2.2 · Notes & Practice",
       note:D("1-IdxYp6KOP-B2OfjyRb7B8SvUS8A0HLW"),
       ans:D("18BbT74x5M3yyQ3h_yhUHuWl0gCY3ngwj"), /* key: D("18BbT74x5M3yyQ3h_yhUHuWl0gCY3ngwj") */ extras:[
+      ["Core Concepts: Factoring (answers included)",D("1vZIUkn-1SHN52IL8OP47433ibCUZnKQQ"),"skills"],
       ["Basic Factoring Review (optional)",D("1h-zlXBBuHL45eO588zOUL1G6cYuLWRii"),"doc"],
       ["Ms Havrot: Common Factoring & Grouping","https://www.youtube.com/watch?v=a9zVcmKx-Lc","vid"],
       ["Ms Havrot: Simple Trinomials","https://www.youtube.com/watch?v=a_B_Fbck5l8","vid"],
@@ -210,6 +212,7 @@ const COURSE = {
       noteLabel:"Sheet 2.3 · Notes & Practice",
       note:D("1SBvNw7eNT9NcuqnubM9HyMdhC8yvt2zH"),
       ans:D("1Q3RlHBq-Y-TJi8u4ozhJ1dChaiW5R6qY"), /* key: D("1Q3RlHBq-Y-TJi8u4ozhJ1dChaiW5R6qY") */ extras:[
+      ["Core Concepts: Simplifying Rational Expressions (answers included)",D("12HW1ZHDZD2sbkPmJBLORcNvI_fSbGHGL"),"skills"],
       ["Ms Havrot: Simplifying Rational Expressions","https://www.youtube.com/watch?v=V-HXjfE2SOg","vid"],
       ["Khan: Simplifying Rational Expressions","https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:rational/x2ec2f6f830c9fb89:cancel-common-factor/v/simplifying-rational-expressions-introduction","vid"],
       ["Simplify & State Restrictions",D("19n3xokMaxMtq6kpZBkaUgVeeiK3wQWQ0"),"doc"],
@@ -222,6 +225,7 @@ const COURSE = {
       noteLabel:"Sheet 2.4 · Notes & Practice",
       note:D("1eC8nybUa_MxNJJNBs1Hiovpn2Q7SZ2mx"),
       ans:D("18FDCj062GFTFuJqIMzz0bcAmI0fvz_UF"), /* key: D("18FDCj062GFTFuJqIMzz0bcAmI0fvz_UF") */ extras:[
+      ["Core Concepts: Multiplying and Dividing (answers included)",D("1Wd8E_NxtPUWFe0QZIn-dhKZIvIw0-Nav"),"skills"],
       ["Ms Havrot: Multiplying & Dividing Rational Expressions","https://www.youtube.com/watch?v=Znsdg2NXOfQ","vid"],
       ["Multiply & Divide Worksheet",D("19vmowHQjkmaGZ-D4hmK84-ugEdDIYE4R"),"doc"],
       ["Answers",D("1AA4cWKRnuoVkFbi1nebq2cxiUusmhVil"),"ans"],
@@ -235,6 +239,7 @@ const COURSE = {
       noteLabel:"Sheet 2.5 · Notes & Practice",
       note:D("1WF9YkAGvvwMwVKauJcaWzQzDz10H-FTU"),
       ans:D("10SlQXpVxVsXiPdViOdBRZV5uQyQvxLRp"), /* key: D("10SlQXpVxVsXiPdViOdBRZV5uQyQvxLRp") */ extras:[
+      ["Core Concepts: Adding and Subtracting (answers included)",D("1uTZLQoxAAEsTWwBMrLC81V9wXszRbqcN"),"skills"],
       ["Ms Havrot: Adding & Subtracting Rational Expressions","https://www.youtube.com/watch?v=TGdEY0DPmnI","vid"],
       ["Adding Rational Expressions","https://www.youtube.com/watch?v=Wk8ZZhE9ZjI","vid"],
       ["Subtracting Rational Expressions","https://www.youtube.com/watch?v=c-8xQyU0ch0","vid"],
@@ -268,6 +273,7 @@ const COURSE = {
       noteLabel:"Sheet 2.8 · Notes & Practice",
       note:D("1Zo8ueVEUrJuhNeVM734WOPG-ZTlS9oxd"),
       ans:D("1txA1v5ToO8KS3ZLHV6Wbnn-5uRivcm6t"), /* key: D("1txA1v5ToO8KS3ZLHV6Wbnn-5uRivcm6t") */ extras:[
+      ["Core Concepts: Graphing Rational Expressions (answers included)",D("1NfVSfYzz8QqhNVuctZqVgw7yf7Lz_8tL"),"skills"],
       ["Ms Havrot: There is a Hole in the Graph","https://www.youtube.com/watch?v=HG1CBlGMFuc","vid"],
     ]},
     {d:22, iso:"2026-10-01",

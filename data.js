@@ -851,7 +851,7 @@ const COURSE = {
       ["JensenMath: Discrete Functions Unit Review",D("1xqNZggVu-J53CUDbkf7unqvMtKZDeb-G"),"doc"],
       ["Answers",D("12EFq4uelsxk2GsaUmAlfOxRqzWvqJJ5D"),"ans"],
     ]},
-    {d:85, iso:"2027-01-15", flag:"test", covers:"Unit 7 + Quadratic Functions",
+    {d:85, iso:"2027-01-15", flag:"test", covers:"Unit 7",
       topic:"", extras:[]},
   ]},
 

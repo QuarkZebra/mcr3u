@@ -164,6 +164,6 @@
     t=Math.max(0,+qs.get("snow")||0);   // ?snow=1.5 jumps to second 1.5 for a look
     last=performance.now();requestAnimationFrame(frame);
   }
-  const go=()=>setTimeout(start,1200);
-  if(document.readyState==="complete")go();else window.addEventListener("load",go);
+  /* starts at once (9 Dec 2026): the script is deferred, so the page is already built */
+  if(document.body)start();else document.addEventListener("DOMContentLoaded",start);
 })();

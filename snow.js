@@ -5,7 +5,8 @@
   const day=tp&&/^\d{4}-\d{2}-\d{2}$/.test(tp)?new Date(tp+"T12:00"):new Date();
   if(!qs.has("snow")&&day.getMonth()!==11)return;
 
-  const RAMP=12,FLY=8.5,TAPER=6,FADE=4,END=RAMP+FLY+TAPER+FADE;   // seconds
+  const RAMP=1,FLY=2,TAPER=.6,FADE=.4,END=RAMP+FLY+TAPER+FADE;   // seconds: the whole show runs 4 s (9 Dec 2026)
+  const FALL=3.2,RATE=3.5;   // the snow falls faster and thicker so it still fills the screen in 4 s
   const cv=document.createElement("canvas"),cx=cv.getContext("2d");
   cv.setAttribute("aria-hidden","true");
   cv.style.cssText="position:fixed;inset:0;width:100%;height:100%;z-index:950;pointer-events:none";
@@ -120,10 +121,10 @@
 
     /* snow: a few flakes a second at first, a full fall by the time Santa arrives */
     if(thin>0){
-      owed+=dt*Math.max(.6,W/1440)*64*(.05+.95*k*k)*thin*thin;
+      owed+=dt*Math.max(.6,W/1440)*64*RATE*(.05+.95*k*k)*thin*thin;
       while(owed>=1){owed--;
         const r=.8+Math.random()*(1.2+2.2*k);
-        flakes.push({x:Math.random()*(W+120)-60,y:-6,r,vy:(34+r*20)*(.8+Math.random()*.4),ph:Math.random()*6.3,a:.55+Math.random()*.4});
+        flakes.push({x:Math.random()*(W+120)-60,y:-6,r,vy:FALL*(34+r*20)*(.8+Math.random()*.4),ph:Math.random()*6.3,a:.55+Math.random()*.4});
       }
     }
     cx.fillStyle="#fff";
@@ -160,7 +161,7 @@
   function start(){
     if(started)return;started=true;
     document.body.append(cv,team);size();window.addEventListener("resize",size);
-    t=Math.max(0,+qs.get("snow")||0);   // ?snow=14 jumps to second 14 for a look
+    t=Math.max(0,+qs.get("snow")||0);   // ?snow=1.5 jumps to second 1.5 for a look
     last=performance.now();requestAnimationFrame(frame);
   }
   const go=()=>setTimeout(start,1200);

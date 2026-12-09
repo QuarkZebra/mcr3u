@@ -716,7 +716,7 @@ const COURSE = {
       ["Answers",D("1_ue-5SDtC7Ibhz9PZCL6mms1OjkoEWzj"),"ans"],
     ]},
     {d:68, iso:"2026-12-09", topic:"Review",
-      noteLabel:"Practice Test", ansLabel:"Answers", note:D("18ohBKyhAnMsWkDRVbSolH26yTrAw-tT_"), ans:"", /* key: D("1aeGCmBw0K8wxfGORpJz9GznJVR6azOxP") */ extras:[
+      noteLabel:"Practice Test", ansLabel:"Answers", note:D("18ohBKyhAnMsWkDRVbSolH26yTrAw-tT_"), ans:D("1aeGCmBw0K8wxfGORpJz9GznJVR6azOxP"), /* key: D("1aeGCmBw0K8wxfGORpJz9GznJVR6azOxP") */ extras:[
       ["Unit 6 Summary",D("1gsakFdz-b2OBAf_Acm1FmLxKkbWslLld"),"summary"],
       ["Core Concepts Review",D("1ATK3HQaEYue0qq03zGG5NP-RkFdY15uO"),"skills"], ["Solutions",D("1mDGnh3gV11Ox0MWEVnPi_2GRifUiOM6n"),"ans"],
       ["Ms Havrot: Unit 6 Practice Test","https://www.youtube.com/watch?v=FUaJhcVd52o","vid"],

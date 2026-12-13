@@ -731,7 +731,7 @@ const COURSE = {
   {name:"Discrete Functions", days:[
     {d:70, iso:"2026-12-11", topic:"Arithmetic Sequences", num:"7.1",
       note:D("1YRvgX_8miXnuAUNfoMJ2QvBDmi3hKfj1"),
-      ans:"", /* key: D("1Np4YU7KA5zRcmqI3R_HvN2smgjdrRvfA") */ extras:[
+      ans:D("1Np4YU7KA5zRcmqI3R_HvN2smgjdrRvfA"), /* key: D("1Np4YU7KA5zRcmqI3R_HvN2smgjdrRvfA") */ extras:[
       ["Unit 7 Prerequisite Skills (answers included)",D("1yWx_m8uvFlSvPdh32lRa_AOOhTRqXXxk"),"skills"],
       ["Core Concepts: Arithmetic Sequences (answers included)",D("190lhUQrsPzpt-GKX3ZqHR5e5DHbnteAh"),"skills"],
       ["JensenMath: Arithmetic & Geometric Sequences (full lesson, 18 min)","https://www.youtube.com/watch?v=-_myO_Lmdbw","vid"],

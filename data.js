@@ -741,7 +741,7 @@ const COURSE = {
     ]},
     {d:71, iso:"2026-12-14", topic:"Arithmetic Series", num:"7.2",
       note:D("1_2G8AIGTT4SdKJhUgTWOA9XgmQyc7TKj"),
-      ans:"", /* key: D("14_2JMCadpwKliGWLL_-oANh-xZbFHS3a") */ extras:[
+      ans:D("14_2JMCadpwKliGWLL_-oANh-xZbFHS3a"), /* key: D("14_2JMCadpwKliGWLL_-oANh-xZbFHS3a") */ extras:[
       ["Core Concepts: Arithmetic Series (answers included)",D("1Ul-UcJ_tg-R2q3P6ocEttZ41mALcLU7d"),"skills"],
       ["Sum of an Arithmetic Series, Intro (4 min)","https://www.youtube.com/watch?v=coLNGmu624s","vid"],
       ["JensenMath: Arithmetic & Geometric Series (full lesson, 16 min)","https://www.youtube.com/watch?v=JtnMrqsA9Io","vid"],

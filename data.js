@@ -753,7 +753,7 @@ const COURSE = {
     {d:72, iso:"2026-12-15", flag:"pquiz", covers:"Current Topics + Domain & Range + Other Old Topic",
       topic:"Geometric Sequences", num:"7.3",
       note:D("1Oj210nWTLwvlxo0PkwJpD2aeIRfxqiLo"),
-      ans:"", /* key: D("1ewN626og8EpmQRHj-9CDJFsYdpwDDCkO") */ extras:[
+      ans:D("1ewN626og8EpmQRHj-9CDJFsYdpwDDCkO"), /* key: D("1ewN626og8EpmQRHj-9CDJFsYdpwDDCkO") */ extras:[
       ["Core Concepts: Geometric Sequences (answers included)",D("1JS1WETrdTGbSIXHQN21qBHZNTAW2wGxz"),"skills"],
       ["JensenMath: More Arithmetic & Geometric Sequences (full lesson, 19 min)","https://www.youtube.com/watch?v=5W_kr8KsffA","vid"],
       ["Ms Havrot 7.2: Geometric Sequences","https://www.youtube.com/watch?v=jtVesKxLyIA","vid"],

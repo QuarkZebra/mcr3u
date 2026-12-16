@@ -762,7 +762,7 @@ const COURSE = {
     ]},
     {d:73, iso:"2026-12-16", topic:"Geometric Series", num:"7.4",
       note:D("1qIvJJqWc53MxMLaqaIDmPXDEXsE-8N0o"),
-      ans:"", /* key: D("1SPxT23KAvfoMKNwMSXkVvAyM4NxpZ3Iz") */ extras:[
+      ans:D("1SPxT23KAvfoMKNwMSXkVvAyM4NxpZ3Iz"), /* key: D("1SPxT23KAvfoMKNwMSXkVvAyM4NxpZ3Iz") */ extras:[
       ["Core Concepts: Geometric Series (answers included)",D("1bXDEQYLH-Tg9BJMqyyMkDn43XmFwQEMo"),"skills"],
       ["Sum of a Geometric Series (4 min)","https://www.youtube.com/watch?v=mcnblnEsf98","vid"],
       ["Ms Havrot: Sum of a Geometric Series","https://www.youtube.com/watch?v=4iHjc5vi3rQ","vid"],

@@ -71,10 +71,8 @@ body.vc #vcur{display:block}
 #vcur.on:not(.lk) .theme{opacity:0}   /* 3 Dec 2026: off a link the normal pointer shows */
 #vcur .lbl{font-family:var(--mono);font-size:10px;font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round;transition:opacity .15s}
 #vcur .skull,#vcur .haz{opacity:0;transition:opacity .12s;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
-#vcur .parh{fill:none;stroke:var(--bg);stroke-width:5.5;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
-#vcur .par{fill:none;stroke-linecap:round;stroke-linejoin:round}
-#vcur .vtx{transition:transform .12s;transform-origin:center;transform-box:fill-box}
-#vcur.dn .vtx{transform:scale(2)}
+#vcur .arw path{fill:var(--accent);stroke:#fff;stroke-width:1.3;stroke-linejoin:round;transition:transform .1s;transform-origin:0 0}
+#vcur.dn .arw path{transform:scale(.88)}
 
 @media(hover:hover) and (pointer:fine){body.vc.vlk,body.vc.vlk *{cursor:none!important}body.vc input,body.vc textarea{cursor:auto!important}}
 .page{max-width:1080px;margin:0 auto;padding:2.5rem 1.5rem 4rem;position:relative;z-index:1}
@@ -1334,35 +1332,22 @@ function drawStatic(){
 }
 if(reduce)drawStatic();else bgRaf=requestAnimationFrame(loop);
 
-/* ══════════ MCR3U cursor: the parabola ══════════
-   Shown only over a link (3 Dec 2026): a parabola whose vertex is the
-   hotspot, arms swept back against the direction of travel, and a short
-   readout for the unit's function
-   (parabola, exponential, sinusoid in degrees, a sequence of terms, a
-   reciprocal) follows the pointer's position across the link. */
+/* ══════════ MCR3U cursor: a brighter arrow ══════════
+   Shown only over a link. Since 16 Dec 2026 (Matt) the parabola and its
+   readout are gone: over a link the pointer stays an arrow that grows a
+   little and brightens, in the site's violet with a soft glow. */
 const THEME={
   samples:false,
-  subject(name){return /quadratic/i.test(name)?"quad":/exponential/i.test(name)?"exp":/trig|sinusoid/i.test(name)?"trig":/discrete/i.test(name)?"seq":/rational|radical/i.test(name)?"rat":/function/i.test(name)?"fn":""},
+  subject(){return ""},
   init(S){
-    S.e={parh:S.el("path","parh"),par:S.el("path","par"),vtx:S.el("circle","vtx",{r:2.4})};
+    S.e={g:S.el("g","arw")};
+    S.e.p=S.el("path","",{d:"M0 0L0 16.6L4.1 12.8L6.9 19.1L9.7 17.9L7 11.7L12.6 11.7Z"},S.e.g);
   },
-  burst(S){for(let i=0;i<12;i++){const a=i/12*6.283+Math.random()*.4,v=2.5+Math.random()*2;S.drop(S.mx,S.my,S.c,800,{vx:Math.cos(a)*v,vy:Math.sin(a)*v,burst:true,w:3,grow:2.2})}},
   frame(S){
-    const e=S.e,{mx,my,c,boost}=S;
-    const dx=-Math.cos(S.ang),dy=-Math.sin(S.ang),nx=-dy,ny=dx;
-    const w=9+4*boost,L=12+6*boost,a=L/(w*w);
-    let d="";
-    for(let i=0;i<=16;i++){const s=-w+2*w*i/16,q=a*s*s;d+=(i?"L":"M")+(mx+nx*s+dx*q).toFixed(1)+" "+(my+ny*s+dy*q).toFixed(1)}
-    e.par.setAttribute("d",d);e.par.setAttribute("stroke",c);e.par.setAttribute("stroke-width",2.2+boost);e.parh.setAttribute("d",d);
-    e.vtx.setAttribute("cx",mx);e.vtx.setAttribute("cy",my);e.vtx.setAttribute("fill",c);
-    const warn=S.onAns||S.onHaz;[e.par,e.parh,e.vtx].forEach(el=>el.style.opacity=warn?0:1);
-    if(S.on&&S.kind&&S.rect&&!warn&&boost>.5){
-      const r=S.rect,u=Math.max(-1,Math.min(1,(mx-(r.left+r.right)/2)/Math.max(20,r.width/2))),m=s=>s.replace("-","−");
-      const F={quad:u=>u*u*2-1,exp:u=>(Math.pow(2,3*u)-.125)/7.875*2-1,trig:u=>Math.sin(u*6.283),rat:u=>Math.abs(u)<.05?NaN:Math.max(-1,Math.min(1,.12/u)),fn:u=>.5*Math.sin(3*u)+.45*Math.cos(5*u)}[S.kind];
-      if(S.kind==="seq"){const n=Math.max(1,Math.min(8,Math.round((u+1)/2*7)+1));S.label=`t${"₀₁₂₃₄₅₆₇₈₉"[n]} = ${(1+1.5*(n-1)).toFixed(1)}`}
-      else{const y=F(u);S.label=!isFinite(y)?"y → ∞":S.kind==="trig"?`θ = ${Math.round((u+1)*180)}°, sin θ = ${m(y.toFixed(2))}`:S.kind==="exp"?`2^x = ${Math.pow(2,3*u).toFixed(1)}`:`y = ${m((y*4).toFixed(2))}`}
-      S.labelOp=(boost-.5)*2;
-    }
+    const e=S.e,{mx,my,boost}=S,k=1+.3*boost;
+    e.g.setAttribute("transform",`translate(${mx} ${my}) scale(${k.toFixed(3)})`);
+    e.g.style.filter=`brightness(${(1+.2*boost).toFixed(2)}) drop-shadow(0 0 ${(4*boost).toFixed(1)}px var(--accent-2))`;
+    e.g.style.opacity=S.onAns||S.onHaz?0:1;
   }
 };
 

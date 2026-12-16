@@ -1,4 +1,4 @@
-/* Snow, then Santa. Plays once per page load in December; ?snow forces it. */
+/* Snow (Santa off since 16 Dec 2026). Plays once per page load in December; ?snow forces it. */
 (function(){
   if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
   const qs=new URLSearchParams(location.search),tp=qs.get("today");
@@ -6,6 +6,7 @@
   if(!qs.has("snow")&&day.getMonth()!==11)return;
 
   const RAMP=1,FLY=2,TAPER=.6,FADE=.4,END=RAMP+FLY+TAPER+FADE;   // seconds: the whole show runs 4 s (9 Dec 2026)
+  const SANTA=false;   // the sleigh is off (16 Dec 2026, Matt); set true to bring it back
   const FALL=3.2,RATE=3.5;   // the snow falls faster and thicker so it still fills the screen in 4 s
   const cv=document.createElement("canvas"),cx=cv.getContext("2d");
   cv.setAttribute("aria-hidden","true");
@@ -137,7 +138,7 @@
 
     /* Santa: in from the left on a shallow arc, out the right */
     const p=(t-RAMP)/FLY;
-    if(p>0&&p<1){
+    if(SANTA&&p>0&&p<1){
       const w=Math.max(330,Math.min(780,W*.62)),s=w/644,span=W+w+80;
       const x=-w-40+span*p,y=H*.34-H*.15*Math.sin(Math.PI*p)+Math.sin(t*2.2)*5;
       const ang=Math.atan2(-H*.15*Math.PI*Math.cos(Math.PI*p),span);
@@ -160,7 +161,7 @@
   }
   function start(){
     if(started)return;started=true;
-    document.body.append(cv,team);size();window.addEventListener("resize",size);
+    document.body.append(cv);if(SANTA)document.body.append(team);size();window.addEventListener("resize",size);
     t=Math.max(0,+qs.get("snow")||0);   // ?snow=1.5 jumps to second 1.5 for a look
     last=performance.now();requestAnimationFrame(frame);
   }

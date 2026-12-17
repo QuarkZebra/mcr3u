@@ -1,5 +1,7 @@
-/* Snow (Santa off since 16 Dec 2026). Plays once per page load in December; ?snow forces it. */
+/* Snow and Santa, both off since 16 Dec 2026. Plays once per page load in December; ?snow forces it. */
 (function(){
+  const SNOW=false;   // the whole show is off (16 Dec 2026, Matt); set true to bring the snow back
+  if(!SNOW)return;
   if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
   const qs=new URLSearchParams(location.search),tp=qs.get("today");
   const day=tp&&/^\d{4}-\d{2}-\d{2}$/.test(tp)?new Date(tp+"T12:00"):new Date();

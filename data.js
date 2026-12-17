@@ -773,7 +773,7 @@ const COURSE = {
       topic:"Recursive Sequences",
       noteLabel:"Blank Note & Practice Problems",
       note:D("1bG1c7fbVWSXhw7akwLuPzughdj3hlFxD"),
-      ans:"", /* key: D("10czApFa2sNWXpWtSGaIqludtvrXbH_V0") */ extras:[
+      ans:D("10czApFa2sNWXpWtSGaIqludtvrXbH_V0"), /* key: D("10czApFa2sNWXpWtSGaIqludtvrXbH_V0") */ extras:[
       ["Core Concepts: Recursive Sequences (answers included)",D("1M4w_CqGPBIZGWvxvb-fjdEDsV195joFd"),"skills"],
       ["Khan: Evaluating Sequences in Recursive Form","https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:sequences/x2f8bb11595b61c86:general-sequences/v/recursive-formulas-for-sequences","vid"],
       ["JensenMath: Recursive Functions (full lesson, 17 min)","https://www.youtube.com/watch?v=dLPs0-G_Hkg","vid"],
